@@ -21,7 +21,7 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="binary_expression_tree.py" />
+    <Compile Include="triage_system.py" />
     <Compile Include="stack.py" />
     <Compile Include="main.py" />
   </ItemGroup>
